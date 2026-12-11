@@ -1,3 +1,9 @@
+> **Archived: no longer maintained.** This package is not developed any more and is
+> not recommended for new work. It has known bugs, and parts of it fail on recent Python versions.
+> For ground-side MAVLink scripting with ArduPilot, use
+> [pymavlink](https://github.com/ArduPilot/pymavlink) directly; for manoeuvres and
+> test sequences in flight, use ArduPilot's on-board Lua scripting.
+
 This project will contain an opinionated but tidy way to talk to a Drone through PyMavLink 
 using the PyFlightCoach Libraries
 
